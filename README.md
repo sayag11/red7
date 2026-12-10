@@ -42,7 +42,7 @@ Ties are broken by the highest card, then by color rank (red > orange > … > vi
 
 ## Running locally
 
-Requires Node 22+.
+Requires Node 24 (npm 11), the version CI uses.
 
 ```bash
 npm install
