@@ -1,0 +1,155 @@
+parserOptions:
+  ecmaVersion: latest
+  sourceType: module
+  ecmaFeatures:
+    jsx: true
+
+extends:
+  - eslint:recommended
+  - plugin:react/recommended
+  - prettier
+
+plugins:
+  - react
+  - react-hooks
+  - import
+
+settings:
+  react:
+    version: detect
+  import/resolver:
+    node:
+      moduleDirectory:
+        - src
+        - node_modules
+env:
+  browser: true
+  node: true
+  es6: true
+
+globals:
+  jest: true
+  expect: true
+  describe: true
+  it: true
+  test: true
+  beforeAll: true
+  beforeEach: true
+  afterAll: true
+  afterEach: true
+  shallow: true
+  render: true
+  mount: true
+
+rules:
+  semi:
+    - error
+    - always
+  no-extra-semi:
+    - error
+  semi-spacing:
+    - error
+  indent:
+    - error
+    - tab
+    - SwitchCase: 1
+  curly:
+    - error
+    - multi-line
+  no-var:
+    - error
+  comma-dangle:
+    - error
+    - only-multiline
+  #  quotes:
+  #    - error
+  #    - single
+  no-useless-concat:
+    - error
+  no-console:
+    - off
+  no-debugger:
+    - error
+  no-unused-vars:
+    - off
+  no-lonely-if:
+    - error
+  react/prop-types:
+    - off
+  react-hooks/rules-of-hooks:
+    - error
+  react-hooks/exhaustive-deps:
+    - error
+  #  object-curly-spacing:
+  #    - error
+  #    - never
+  keyword-spacing:
+    - error
+  space-before-blocks:
+    - error
+  arrow-spacing:
+    - error
+  #  arrow-parens:
+  #    - error
+  #    - as-needed
+  space-before-function-paren:
+    - error
+    - anonymous: never
+      named: never
+      asyncArrow: always
+  react/jsx-tag-spacing:
+    - error
+  react/jsx-curly-spacing:
+    - error
+    - never
+  brace-style:
+    - error
+    - stroustrup
+    - allowSingleLine: true
+  object-curly-spacing:
+    - error
+    - never
+  array-bracket-spacing:
+    - error
+    - never
+  func-call-spacing:
+    - error
+    - never
+  react/no-deprecated:
+    - off
+  no-prototype-builtins:
+    - off
+  import/no-unresolved:
+    - off
+  import/no-duplicates:
+    - error
+  react/display-name:
+    - off
+  import/order:
+    - error
+    - groups:
+        - builtin
+        - external
+        - internal
+        - parent
+        - sibling
+      pathGroups:
+        - pattern: styled-components
+          group: builtin
+          position: before
+        - pattern: react-dom
+          group: builtin
+          position: before
+        - pattern: react
+          group: builtin
+          position: before
+        - pattern: shared/**
+          group: external
+          position: after
+      pathGroupsExcludedImportTypes:
+        - react
+        - react-dom
+        - styled-components
+      alphabetize:
+        order: asc
+        caseInsensitive: true

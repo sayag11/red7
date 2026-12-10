@@ -1,0 +1,19 @@
+{
+  "name": "red7-server",
+  "version": "1.0.0",
+  "description": "Socket.IO + Express server for the Red7 online card game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Yehonatan Sayag",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4"
+  },
+  "overrides": {
+    "qs": "^6.16.3"
+  }
+}
