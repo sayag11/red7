@@ -1,5 +1,7 @@
 # Red7 Online
 
+[![CI](https://github.com/sayag11/red7/actions/workflows/ci.yml/badge.svg)](https://github.com/sayag11/red7/actions/workflows/ci.yml)
+
 A real-time multiplayer, browser-based implementation of the card game **Red7**: create or join a
 room in the lobby, and play a synchronized game with other players over WebSockets.
 
@@ -11,6 +13,8 @@ server wakes up)
 > practice real-time multiplayer web development. It is not affiliated with, endorsed by, or
 > sponsored by the game's designers or publisher. The original card art is **not** included; the
 > game draws plain CSS card faces instead. If you enjoy the game, please buy the real thing.
+
+![A two-player game in progress: your palette and hand at the bottom, the opponent at the top, the deck and the rule pile in the middle](docs/screenshot.png)
 
 ## How to play
 
