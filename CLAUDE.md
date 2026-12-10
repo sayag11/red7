@@ -23,6 +23,22 @@ npm test             # vitest run
 cd red7/server && npm start   # node server.js
 ```
 
+### Freeing disk space
+
+Dependencies and build output can be regenerated (about 230 MB):
+
+```bash
+cd red7
+rm -rf node_modules server/node_modules dist   # clean
+
+npm ci && npm ci --prefix server               # restore
+npm run build                                  # dist/, only needed for a production build
+```
+
+Don't use `git clean -X`: it also deletes the git-ignored `.cert/` and the card art in
+`src/assets/cards/*.png`, which exists only locally (not in git; see the `red7-archive` repo or
+`../red7-full-history-backup.bundle` to restore it).
+
 ## Architecture
 
 - **`src/game/`** — Pure TypeScript rules engine (deck, moves, canvas rules, types). No React/DOM;
