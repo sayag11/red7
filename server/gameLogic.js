@@ -186,7 +186,7 @@ function playerJoinsRoom(player, roomId) {
 		.emit(ONLINE_STATUS_UPDATE, {rooms});
 
 
-	// TODO Yehonatan - wtf - check if roomId is used in onlineStatus in FE
+	// TODO: confirm the client still reads `roomId` from this ONLINE_STATUS_UPDATE; remove if unused
 	if (Object.keys(room.players).length === 1) {
 		io.sockets
 			.in(roomId)
